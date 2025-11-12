@@ -1,0 +1,185 @@
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+body{
+  padding: 0;
+  margin: 0;
+}
+
+.container-80{
+    width: 80%;
+    margin: auto;
+}
+.w-60{
+  width: 60%;
+}
+
+.navbar .nav-item .nav-link,
+.navbar .navbar-brand {
+  color: inherit ;
+}
+
+nav{
+  background-color: #1E202B;
+}
+
+
+ul li{
+    border: 1px solid transparent; 
+
+  transition: all 0.1s ease;
+
+}
+
+ul li:hover  {
+  border-color: dodgerblue;
+  
+  
+  
+  color: dodgerblue !important;
+  border-radius: 50px;
+}
+
+
+.content{
+   /* height: 500px; */
+  background: linear-gradient(to bottom, transparent 50%, #1E202B 50%), url('../Images/banner.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.bg-b{
+  background-color: #1E202B ;
+}
+
+.bg-b::placeholder {
+  color: #ccccccaa !important;
+}
+.bg-b:focus {
+  background-color: #1E202B !important;  
+  color: #fff !important;               
+  box-shadow: none !important;           
+  border: none !important;               
+}
+
+.text-mut{
+  color: #ccccccaa !important;
+}
+
+
+
+
+#todayTitle{
+  background-color: #2D303D;
+  color: #BFC1C8;
+  border-top-left-radius: 7px;
+}
+#todayContent{
+  background-color: #323544;
+  color: #BFC1C8;
+  h2{
+    font-family:sans-serif ;
+    font-weight: 700;
+    font-size: 90px;
+    line-height: 135px;
+  }
+  p{
+    font-family: sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+  }
+  border-bottom-left-radius:7px;
+
+}
+
+#tomorrow{
+  background-color: #222530;
+  color: #BFC1C8;
+}
+#tomorrowContent{
+
+   background-color: #262936;
+  color: #BFC1C8;
+  h2{
+    font-family:sans-serif ;
+    font-weight: 700;
+    font-size: 90px;
+    line-height: 135px;
+  }
+  p{
+    font-family: sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+  }
+}
+#nextTomorrow{
+ background-color: #2D303D;
+  color: #BFC1C8;
+    border-top-right-radius: 7px;
+
+
+}
+
+#nextTomorrowContent{
+    background-color: #323544;
+  color: #BFC1C8;
+  h2{
+    font-family:sans-serif ;
+    font-weight: 700;
+    font-size: 90px;
+    line-height: 135px;
+  }
+  p{
+    font-family: sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+  }
+      border-bottom-right-radius: 7px;
+
+}
+
+
+
+
+
+
+#icons{
+  p{
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 300;
+  }
+}
+
+footer{
+  background-color: #262936;
+  
+}
+
+
+#footerIcon div{
+  color: #009bd8df !important;
+ 
+}
+
+#footerIcon div:hover{
+  color: white !important;
+  background-color: #009AD8;
+  cursor: pointer;
+}
+
+footer #footId{
+  color: rgb(191, 193, 200);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 21px;
+  font-family: sans-serif;
+}
+
+.w-11{
+  width: 11%;
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="stylesheet" href="Css/bootstrap.min.css">
+    <link rel="stylesheet" href="Css/style.css">
+    
+</head>
+<body>
+    
+    
+
+
+<nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid container-80 py-4 text-white  d-flex justify-content-between align-items-center ">
+    <a class="navbar-brand d-flex" href="#"> <img src="Images/logo@2x.png" alt="logo" width="64" height="38" class="mt-2" > <div class="ms-3 "><h3 class="m-0">Weather</h3> <p class="m-0  fs-6" style="opacity: 0.55;" >tagline goes here</p> </div></a>
+    <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end text-center" id="navbarNav">
+      <ul class="navbar-nav mx-sm-auto mx-md-3 ">
+        <li class="nav-item mx-3 px-2 ">
+          <a class="nav-link active px-3 " aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item mx-3 px-2">
+          <a class="nav-link" href="#">News</a>
+        </li>
+        <li class="nav-item mx-3 px-2">
+          <a class="nav-link" href="#">Live Cameras</a>
+        </li>
+        <li class="nav-item mx-3 px-2">
+          <a class="nav-link" href="#">Photos</a>
+        </li>
+        <li class="nav-item mx-3 px-2 ">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+       
+      </ul>
+    </div>
+  </div>
+</nav> 
+
+
+
+ <div class="content py-5 position-relative">
+  <div class="container-80 position-relative ">
+    
+    <input 
+      class="form-control rounded-5 py-3 ps-4 pe-5 shadow-none border-0 bg-b text-white" 
+      type="search" 
+      placeholder="Find your location..." 
+      aria-label="default input example" id="searchInput">
+
+    <button 
+      class="btn btn-info position-absolute end-0 top-50 translate-middle-y me-2 px-4 py-2 rounded-5" id="searchBtn">
+      <i class="bi bi-search text-white"> Search</i>
+    </button>
+
+  </div>
+
+<div class="container-80 ">
+  
+
+ <div class="row mt-5 mx-2 g-0">
+
+      <div class="col-lg-4 ">
+        <div >
+          <div id="todayTitle" class="d-flex justify-content-between align-items-center px-3 py-1 "><p id="todayName">Sunday</p> <p><span id="todayNumber"> 9 </span> <span id="todayManth"> November</span> </p></div>
+
+          <div id="todayContent" class="ps-3 pb-2"> 
+            <p class="pt-4" id="cityName">Giza</p>
+            <h2 class="text-white mb-0" id="cityDegree">22.2oC</h2> 
+
+            <div class="" ><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png" class="" id="imagIcon"></div>
+            <p class="pt-4 text-info" id="todayText">clear</p>
+            <div class="d-flex p-0 mb-0 " id="icons">
+              <p class="mb-0 " ><i class="fa-solid fa-umbrella text-mut"></i> <span id="humidity">20%</span> </p>
+              <p class="mb-0 ms-3"><i class="fa-solid fa-wind text-mut"></i>  <span id="wind"> 18Km/h</span> </p>
+              <p class="mb-0 ms-3"> <i class="fa-solid fa-compass text-mut"></i> <span id="windDicrtion"> East</span> </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+        <div class="col-lg-4 ">
+        <div >
+          <div id="tomorrow" class="  text-center py-1 "><p class="next-day-name">Sunday</p> </div>
+
+          <div id="tomorrowContent" class="py-5 d-flex justify-content-center align-items-center"> 
+            <div class="d-flex flex-column justify-content-center align-items-center" >
+             <img src="Images/113.png" alt="" class=" next-condition-img">
+             <p class="pt-3 text-center next-max-temp">22.2oC</p>
+             <p class="text-center next-min-temp">19.9</p>
+            <p class="pt-2 pb-5 text-info text-center next-condition-text">clear</p>
+           </div>
+          </div>
+        </div>
+      </div>
+
+
+
+        <div class="col-lg-4 ">
+        <div >
+          <div id="nextTomorrow" class="  text-center py-1 "><p class="next-day-name">Sunday</p> </div>
+
+          <div id="nextTomorrowContent" class="py-5 d-flex justify-content-center align-items-center"> 
+            <div class="d-flex flex-column justify-content-center align-items-center" >
+             <img src="Images/113.png" alt="" class="  next-condition-img">
+
+             <p class="pt-3 text-center next-max-temp">22.2oC</p>
+             <p class="text-center next-min-temp">19.9</p>
+            <p class="pt-2 pb-5 text-info text-center next-condition-text">clear</p>
+           </div>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div> 
+
+
+
+    </div>
+
+</div>
+
+  
+    <footer class="py-5">
+
+      <div class="container-80">
+  <div class="row align-items-center justify-content-between ">
+    
+    
+    <div class="col-lg-8 col-md-7 col-sm-12 position-relative mb-3 mb-lg-0">
+      <input 
+        class="form-control rounded-5 py-3 ps-4 pe-5 shadow-none border-0 bg-b text-white" 
+        type="search" 
+        placeholder="Enter Your Email to Subscrib..." 
+        aria-label="default input example">
+
+      <button 
+        class="btn btn-info position-absolute end-0 top-50 translate-middle-y me-3 px-4 py-2 rounded-5">
+        <i class="bi bi-search text-white"></i> Search
+      </button>
+    </div>
+
+    <div class="col-lg-4 col-md-5 col-sm-12 d-flex align-items-center  justify-content-center gap-2   " id="footerIcon">
+      <div class="p-2 rounded-circle bg-b text-center ">
+        <i class="fa-brands fa-facebook fs-4"></i>
+      </div>
+      <div class="p-2 rounded-circle bg-b text-center ">
+        <i class="fa-brands fa-twitter fs-4"></i>
+      </div>
+      <div class="p-2 rounded-circle bg-b text-center ">
+        <i class="fa-brands fa-goodreads-g fs-4"></i>
+      </div>
+      <div class="p-2 rounded-circle bg-b text-center ">
+        <i class="fa-brands fa-github fs-4"></i>
+      </div>
+    </div>
+
+  </div>
+<div>
+  <p class=" ms-3 mt-4 p-0" id="footId">Copyright 2014 Company name. Designed by Themezy. All rights reserved.</p>
+
+</div>
+
+
+</div>
+
+    </footer>
+
+    <script src="JS/all.min.js"></script>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+</html>
